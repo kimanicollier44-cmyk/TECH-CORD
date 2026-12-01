@@ -1,0 +1,1 @@
+TECH-CORD // A-C-D-MATRIX-FORCE: a universal autonomous Web3 swarm in ONE pure-stdlib Python file. Dual-mesh clearnet/dark-web toggle, DAG planner, 7 agents, blast shield, honeypot decoy, airgap signer and 1TB Q6G storage - all deterministic simulations. No real network, no real sends; every real-world action sits behind a HOLD gate. Runs anywhere.
